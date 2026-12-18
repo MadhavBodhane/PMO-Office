@@ -1,0 +1,14 @@
+PROJECT PLAN
+
+Project Name: PMO Office
+
+Objective:
+To manage project planning and inventory records.
+
+Tasks:
+1. Create Project Plan
+2. Maintain Inventory
+3. Track Project Progress
+4. Update GitHub Repository
+
+Status: In Progress
